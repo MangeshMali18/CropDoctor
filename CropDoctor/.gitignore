@@ -39,3 +39,23 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.tempgit status
+*.log
+
+# Android generated files (if android/ is not ignored entirely)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
